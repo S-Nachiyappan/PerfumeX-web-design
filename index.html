@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PerfumeX</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Hover zoom for images */
+    .zoom {
+      transition: transform 0.4s ease;
+    }
+    .zoom:hover {
+      transform: scale(1.08);
+    }
+
+    /* Service section background */
+    .service-box {
+      background-color: #f8f9fa;
+      transition: 0.3s;
+    }
+    .service-box:hover {
+      background-color: #f1f1f1;
+      transform: translateY(-5px);
+    }
+
+    /* Fade-in effect */
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Contact Section */
+    .contact {
+      background-color: #111;
+      color: #fff;
+      padding: 40px 0;
+    }
+    .socials i {
+      margin: 0 10px;
+      font-size: 1.3rem;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+    .socials i:hover {
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">PerfumeX</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#popular">Popular</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero container d-flex flex-column flex-md-row align-items-center justify-content-between py-5 mt-5 fade">
+    <div class="text-center text-md-start mb-4 mb-md-0">
+      <h1 class="fw-bold">Unlock the Power of Perfume</h1>
+      <p class="lead">A Fragrance as Unique as You</p>
+      <button class="btn btn-dark">Explore Now <i class="fa-solid fa-arrow-right ms-1"></i></button>
+    </div>
+    <img src="imresizer-1719247197106.jpg" alt="Perfume" class="img-fluid rounded shadow hero-img" />
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="container py-5 fade">
+    <div class="text-center mb-4">
+      <h2>We Provide Best Customer Experience</h2>
+      <p>|| Experience Elegance With Our Captivating Fragrance ||</p>
+    </div>
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <div class="p-4 rounded shadow-sm h-100 service-box">
+          <i class="fa-regular fa-face-smile fa-2x mb-3"></i>
+          <h4>Personalized Recommendations</h4>
+          <p>Get tailored perfume recommendations based on preferences.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded shadow-sm h-100 service-box">
+          <i class="fa fa-truck fa-2x mb-3"></i>
+          <h4>Free Shipping</h4>
+          <p>Enjoy free shipping on all orders to make shopping easier.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded shadow-sm h-100 service-box">
+          <i class="fa fa-user fa-2x mb-3"></i>
+          <h4>Customer Support</h4>
+          <p>Dedicated customer support for any queries or assistance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="container py-5 fade">
+    <h2 class="text-center mb-4">Our Products</h2>
+    <div class="row g-4">
+      <div class="col-md-3 col-6 text-center">
+        <img src="img1.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img2.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img3.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img7.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular -->
+  <section id="popular" class="container py-5 fade">
+    <h2 class="text-center mb-4">Most Popular</h2>
+    <div class="row g-4">
+      <div class="col-md-3 col-6 text-center">
+        <img src="img4.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img5.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img6.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="col-md-3 col-6 text-center">
+        <img src="img8.jpg" class="img-fluid rounded shadow zoom" alt="Perfume" />
+        <button class="btn btn-outline-dark mt-2">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials py-5 bg-light fade">
+    <div class="container text-center">
+      <h2 class="mb-4">What Our Customers Say</h2>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <p class="lead">"PerfumeX has the most elegant scents! My favorite fragrance lasts all day!"</p>
+            <h6>- Priya Sharma</h6>
+          </div>
+          <div class="carousel-item">
+            <p class="lead">"Excellent service and quick delivery. I love the packaging too!"</p>
+            <h6>- Rahul Verma</h6>
+          </div>
+          <div class="carousel-item">
+            <p class="lead">"Truly luxurious experience — the fragrances are mesmerizing."</p>
+            <h6>- Ananya Rao</h6>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="about-section container my-5 text-center fade">
+    <h2 class="mb-4">About Us</h2>
+    <p>
+      Welcome to <strong>PerfumeX</strong>, where fragrances come alive.
+      Discover our collection of exquisite scents that have been crafted to captivate and inspire.
+      Each perfume embodies elegance and allure, helping you find the perfect scent to match your unique style.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact text-center fade">
+    <p class="mb-1">Contact Us: <a href="mailto:info@perfumex.com" class="text-light">info@perfumex.com</a></p>
+    <div class="socials mb-2">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-square-x-twitter"></i>
+    </div>
+    <small>© 2025 PerfumeX. All rights reserved.</small>
+  </section>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
